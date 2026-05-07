@@ -9,8 +9,9 @@ services:
       - key: PYTHON_VERSION
         value: 3.10.13
 
-  - type: static
+  - type: web
     name: agentic-sentinel-frontend
+    env: static
     rootDir: frontend
     buildCommand: npm install && npm run build
     staticPublishPath: dist
