@@ -1,0 +1,27 @@
+# Data Collection
+praw==7.7.1                   # Reddit API
+requests==2.31.0              # HTTP requests
+beautifulsoup4==4.12.3        # HTML scraping
+lxml==5.1.0                   # HTML parser
+
+# NLP & Processing
+spacy==3.7.4                  # Entity extraction
+transformers==4.40.0          # HuggingFace models
+torch==2.3.0                  # Required by transformers
+googletrans==4.0.0rc1         # Hindi/Hinglish translation
+presidio-analyzer==2.2.354    # PII detection
+presidio-anonymizer==2.2.354  # PII removal
+
+# Database
+# sqlite3 is built-in to Python — no install needed
+
+# Dashboard
+streamlit==1.35.0             # Web UI
+plotly==5.22.0                # Charts
+
+# AI / Agentic
+google-generativeai==0.7.2            # Gemini API for agentic source builder
+
+# Utilities
+python-dotenv==1.0.1          # Load .env secrets
+pandas==2.2.2                 # Data handling

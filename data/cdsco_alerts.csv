@@ -1,0 +1,15 @@
+drug_generic,alert_type,alert_date,alert_description
+Amoxicillin,Safety Alert,2022-03-15,Anaphylaxis and severe skin reactions reported
+Amoxicillin,Drug Alert,2021-07-20,Severe allergic reactions including breathing difficulty
+Ciprofloxacin,Safety Alert,2023-01-10,Tendon rupture and CNS adverse effects reported
+Metformin,Safety Alert,2020-06-01,Lactic acidosis risk in patients with renal impairment
+Paracetamol,Safety Alert,2019-08-12,Hepatotoxicity at high doses liver failure cases reported
+Diclofenac,Safety Alert,2022-09-30,Increased risk of cardiovascular events
+Azithromycin,Drug Alert,2021-04-22,QT prolongation and cardiac arrhythmia reported
+Atorvastatin,Safety Alert,2020-03-18,Myopathy and rhabdomyolysis cases reported
+Omeprazole,Safety Alert,2022-06-05,Hypomagnesemia with long-term use reported
+Amlodipine,Safety Alert,2021-11-25,Peripheral edema and flushing reported
+Levothyroxine,Drug Alert,2022-01-30,Cardiac arrhythmia risk with incorrect dosing
+Clonazepam,Safety Alert,2020-09-10,Dependence and withdrawal syndrome reported
+Escitalopram,Drug Alert,2022-07-15,Suicidal ideation risk in young adults
+Ranitidine,Safety Alert,2019-10-01,NDMA contamination detected product recall issued
