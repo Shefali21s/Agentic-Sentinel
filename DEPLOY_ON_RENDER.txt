@@ -1,0 +1,7 @@
+1. Upload this repository to GitHub.
+2. Go to https://render.com
+3. Click New -> Blueprint
+4. Select your GitHub repository.
+5. Render will automatically detect render.yaml.
+6. Click Apply.
+7. Backend and frontend will deploy automatically.

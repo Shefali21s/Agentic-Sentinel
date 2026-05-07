@@ -5,7 +5,6 @@ beautifulsoup4==4.12.3        # HTML scraping
 lxml==5.1.0                   # HTML parser
 
 # NLP & Processing
-spacy==3.7.4                  # Entity extraction
 transformers==4.40.0          # HuggingFace models
 torch==2.3.0                  # Required by transformers
 googletrans==4.0.0rc1         # Hindi/Hinglish translation
@@ -25,3 +24,8 @@ google-generativeai==0.7.2            # Gemini API for agentic source builder
 # Utilities
 python-dotenv==1.0.1          # Load .env secrets
 pandas==2.2.2                 # Data handling
+setuptools
+wheel
+spacy==3.7.2
+thinc==8.2.2
+blis==0.7.11
